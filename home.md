@@ -4,4 +4,4 @@
 
 大まかなキャラの性能等についてはdustloop wikiを参照。
 
-[https://www.dustloop.com/wiki/index.php?title=GGST/Nagoriyuki](https://www.dustloop.com/wiki/index.php?title=GGST/Nagoriyuki)
+https://www.dustloop.com/wiki/index.php?title=GGST/Nagoriyuki
