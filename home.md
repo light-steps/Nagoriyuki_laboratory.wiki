@@ -2,6 +2,6 @@
 主にDiscordの名残雪チャンネルの情報から。  
 チャンネルのみなさん、いつもありがとうございます…！
 
-大まかなキャラの性能等についてはdustloop wikiを参照するようにします。
+大まかなキャラの性能等についてはdustloop wikiを参照。
 
 [https://www.dustloop.com/wiki/index.php?title=GGST/Nagoriyuki](https://www.dustloop.com/wiki/index.php?title=GGST/Nagoriyuki)
